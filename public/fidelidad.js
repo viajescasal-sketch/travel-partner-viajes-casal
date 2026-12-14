@@ -110,7 +110,7 @@
     box.innerHTML = `<form class="modal-form" id="pvForm">
       <p class="full section-label">⭐ Encuesta postviaje</p>
       <label class="full kb-check"><input type="checkbox" name="surveyEnabled" ${s.surveyEnabled ? 'checked' : ''}> Generar la encuesta sola al regreso de cada viaje (aviso + seguimiento al vendedor con el WhatsApp listo)</label>
-      ${field('¿Cuándo?', `<select name="delayDays">${options([[0, 'El día del regreso'], [1, '1 día después del regreso'], [2, '2 días después'], [3, '3 días después'], [7, '1 semana después']], s.delayDays)}</select>`)}</select>`)}
+      ${field('¿Cuándo?', `<select name="delayDays">${options([[0, 'El día del regreso'], [1, '1 día después del regreso'], [2, '2 días después'], [3, '3 días después'], [7, '1 semana después']], s.delayDays)}</select>`)}
       <label class="full kb-check"><input type="checkbox" name="emailClient" ${s.emailClient ? 'checked' : ''}> Enviar también la encuesta por correo al cliente (si tiene correo)</label>
       ${field('Liga de TripAdvisor (opcional)', `<input name="tripadvisorUrl" maxlength="300" value="${H(s.tripadvisorUrl)}" placeholder="https://www.tripadvisor.com.mx/…">`, true)}
       <p class="full section-label">⭐ Recordatorio de reseña de Google</p>
